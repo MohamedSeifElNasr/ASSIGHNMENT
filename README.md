@@ -227,7 +227,7 @@ ORDER BY CASE c.criticality WHEN 'high' THEN 0 WHEN 'medium' THEN 1 ELSE 2 END, 
 
 ## Deployment
 
-**Hosted demo URL:** `<https://assighnmentclient-production.up.railway.app/risk>`
+**Hosted demo URL:** `https://assighnmentclient-production.up.railway.app/risk`
 
 ## Screenshots
 
