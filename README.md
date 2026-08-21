@@ -231,9 +231,18 @@ ORDER BY CASE c.criticality WHEN 'high' THEN 0 WHEN 'medium' THEN 1 ELSE 2 END, 
 
 ## Screenshots
 
-<!-- Add 3–5 screenshots: Dashboard (network graph), Impact Analysis results for
-     TSM Foundry, Product BOM, Risk Report -->
+### Dashboard — dependency network & risk signals
 
-| Dashboard                        | Impact analysis               | Risk report                 | Product BOM                    |
-| -------------------------------- | ----------------------------- | --------------------------- | ------------------------------ |
-| `docs/screenshots/dashboard.png` | `docs/screenshots/impact.png` | `docs/screenshots/risk.png` | `docs/screenshots/product.png` |
+![Dashboard showing supply network graph, stats and top risk signals](docs/screenshots/dashboard.png)
+
+### Impact analysis — supplier disruption + cascade
+
+![Impact analysis showing direct and cascade impact of disrupting a supplier](docs/screenshots/impact.png)
+
+### Product bill of materials (multi-hop traversal)
+
+![Product detail page showing components, suppliers, countries and contract status](docs/screenshots/product.png)
+
+### Risk report — single-sourced components
+
+![Risk report listing single-sourced components and supplier concentration](docs/screenshots/risk.png)
