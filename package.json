@@ -2,7 +2,6 @@
   "name": "chainscope",
   "private": true,
   "version": "1.0.0",
-  "description": "Supply chain risk explorer backed by CognoDB (graph database)",
   "scripts": {
     "install:all": "npm install && npm --prefix server install && npm --prefix client install",
     "seed": "npm --prefix server run seed",
