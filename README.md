@@ -234,6 +234,6 @@ ORDER BY CASE c.criticality WHEN 'high' THEN 0 WHEN 'medium' THEN 1 ELSE 2 END, 
 <!-- Add 3–5 screenshots: Dashboard (network graph), Impact Analysis results for
      TSM Foundry, Product BOM, Risk Report -->
 
-| Dashboard                        | Impact analysis               |
-| -------------------------------- | ----------------------------- |
-| `docs/screenshots/dashboard.png` | `docs/screenshots/impact.png` |
+| Dashboard                        | Impact analysis               | Risk report                 | Product BOM                    |
+| -------------------------------- | ----------------------------- | --------------------------- | ------------------------------ |
+| `docs/screenshots/dashboard.png` | `docs/screenshots/impact.png` | `docs/screenshots/risk.png` | `docs/screenshots/product.png` |
