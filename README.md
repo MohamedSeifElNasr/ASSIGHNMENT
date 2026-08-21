@@ -227,13 +227,7 @@ ORDER BY CASE c.criticality WHEN 'high' THEN 0 WHEN 'medium' THEN 1 ELSE 2 END, 
 
 ## Deployment
 
-Deploy as a single service (e.g., Render/Railway free tier):
-
-1. Build step: `npm install && npm --prefix server install && npm --prefix client install && npm run build`
-2. Start: `npm start`
-3. Env vars: `COGNODB_URI`, `COGNODB_USERNAME`, `COGNODB_PASSWORD`, `PORT`
-
-**Hosted demo URL:** `<paste your deployed URL here>`
+**Hosted demo URL:** `<https://assighnmentclient-production.up.railway.app/risk>`
 
 ## Screenshots
 
